@@ -795,8 +795,8 @@ struttura</panel_attributes>
       <h>154</h>
     </coordinates>
     <panel_attributes>lt=-
-m1=1
-m2=0..*
+m1=0..1
+m2=0..1
 convenzione</panel_attributes>
     <additional_attributes>10.0;10.0;80.0;10.0;80.0;190.0;750.0;190.0</additional_attributes>
   </element>
