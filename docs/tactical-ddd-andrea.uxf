@@ -1,0 +1,1298 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <zoom_level>4</zoom_level>
+  <element>
+    <id>Text</id>
+    <coordinates>
+      <x>192</x>
+      <y>300</y>
+      <w>144</w>
+      <h>16</h>
+    </coordinates>
+    <panel_attributes>*MyAmbu DDD*
+fg=#293D54
+fontsize=26
+halign=left
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>344</x>
+      <y>244</y>
+      <w>80</w>
+      <h>56</h>
+    </coordinates>
+    <panel_attributes>«aggregate root»
+*Paziente*
+--
+codiceFiscale: String [0..1]
+nome: String
+cognome: String
+dataNascita: Date
+--
+aggiornaAnagrafica()
+fg=#235487
+bg=#DCEAF9
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>460</x>
+      <y>236</y>
+      <w>96</w>
+      <h>112</h>
+    </coordinates>
+    <panel_attributes>«aggregate root»
+*SchedaTrasporto*
+--
+id: int
+convenzioneId: Convenzione [0..1]
+prelievo: String
+destinazione: String
+note: String [0..1]
+costo: Decimal
+kmPercorsi: Integer [0..1]
+--
+assegna(assegnazione: Assegnazione)
+prendiInCarico(soccorritoreId: int)
+registraFase(fase: FaseEsecuzione)
+riassegna(assegnazione: Assegnazione)
+completa()
+annulla()
+fg=#235487
+bg=#DCEAF9
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>572</x>
+      <y>236</y>
+      <w>84</w>
+      <h>44</h>
+    </coordinates>
+    <panel_attributes>«domain service»
+*AllocazioneRisorse*
+--
+verificaIdoneita()
+suggerisciAssegnazione()
+fg=#235487
+bg=#FFFFFF
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>360</x>
+      <y>332</y>
+      <w>84</w>
+      <h>44</h>
+    </coordinates>
+    <panel_attributes>«value object»
+*Assegnazione*
+--
+mezzoId: int
+turnoId: int
+soccorritori: List&lt;Soccorritore&gt;
+inizio: DateTime
+fine: DateTime
+fg=#235487
+bg=#FFFFFF
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>572</x>
+      <y>332</y>
+      <w>84</w>
+      <h>44</h>
+    </coordinates>
+    <panel_attributes>«value object»
+*FaseEsecuzione*
+--
+tipo: String
+istante: DateTime
+note: String [0..1]
+fg=#235487
+bg=#FFFFFF
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>420</x>
+      <y>256</y>
+      <w>48</w>
+      <h>16</h>
+    </coordinates>
+    <panel_attributes>lt=-
+fg=#526579
+fontsize=12
+layer=1
+m1=1
+m2=0..*</panel_attributes>
+    <additional_attributes>10.0;10.0;100.0;13.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>552</x>
+      <y>252</y>
+      <w>28</w>
+      <h>12</h>
+    </coordinates>
+    <panel_attributes>lt=..&gt;
+fg=#526579
+fontsize=12
+layer=1</panel_attributes>
+    <additional_attributes>10.0;10.0;50.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>440</x>
+      <y>312</y>
+      <w>28</w>
+      <h>48</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
+fg=#526579
+fontsize=12
+layer=1
+m1=1
+m2=0..1</panel_attributes>
+    <additional_attributes>50.0;10.0;30.0;10.0;30.0;95.0;10.0;95.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>552</x>
+      <y>308</y>
+      <w>28</w>
+      <h>52</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
+fg=#526579
+fontsize=12
+layer=1
+m1=1
+m2=0..*</panel_attributes>
+    <additional_attributes>10.0;10.0;30.0;10.0;30.0;100.0;50.0;100.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>680</x>
+      <y>248</y>
+      <w>88</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>«aggregate root»
+*PraticaTrasporto*
+--
+id: int
+schedaTrasporto: SchedaTrasporto
+incasso: Decimal
+--
+verificaDocumenti()
+generaFattura()
+chiudi()
+fg=#8A4059
+bg=#F5DFE7
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>804</x>
+      <y>224</y>
+      <w>84</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>«aggregate root»
+*Convenzione*
+--
+id: int
+validaDal: Date
+validaAl: Date
+tariffaBase: Decimal
+condizioni: String
+--
+validaAlla(data: Date): Boolean
+fg=#8A4059
+bg=#F5DFE7
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>920</x>
+      <y>236</y>
+      <w>80</w>
+      <h>44</h>
+    </coordinates>
+    <panel_attributes>«aggregate root»
+*StrutturaOspedaliera*
+--
+id: int
+denominazione: String
+recapito: String
+fg=#8A4059
+bg=#F5DFE7
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>788</x>
+      <y>328</y>
+      <w>80</w>
+      <h>52</h>
+    </coordinates>
+    <panel_attributes>«aggregate root»
+*Fattura*
+--
+numero: string
+intestatario: String
+importo: Decimal
+dataFattura: Date [0..1]
+dataIncasso: Date [0..1]
+--
+emetti()
+fg=#8A4059
+bg=#F5DFE7
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>820</x>
+      <y>416</y>
+      <w>80</w>
+      <h>64</h>
+    </coordinates>
+    <panel_attributes>«aggregate root»
+*Spesa*
+--
+id: int
+tipo: String
+importo: Decimal
+manutenzioneId: int [0..1]
+soccorritoreId: int [0..1]
+rifornimentoId:int [0...1]
+--
+contabilizza()
+fg=#8A4059
+bg=#F5DFE7
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>884</x>
+      <y>248</y>
+      <w>44</w>
+      <h>16</h>
+    </coordinates>
+    <panel_attributes>lt=-
+fg=#526579
+fontsize=12
+layer=1
+m1=0..*
+m2=1</panel_attributes>
+    <additional_attributes>10.0;15.0;90.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>748</x>
+      <y>304</y>
+      <w>56</w>
+      <h>32</h>
+    </coordinates>
+    <panel_attributes>lt=-
+fg=#526579
+fontsize=12
+layer=1
+m1=0..*
+m2=0..1</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;30.0;100.0;30.0;100.0;55.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>832</x>
+      <y>376</y>
+      <w>20</w>
+      <h>48</h>
+    </coordinates>
+    <panel_attributes>lt=-
+fg=#526579
+fontsize=12
+layer=1
+m1=0..1
+m2=0..*</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;95.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>144</x>
+      <y>480</y>
+      <w>88</w>
+      <h>68</h>
+    </coordinates>
+    <panel_attributes>«aggregate root»
+*Mezzo*
+--
+id: int
+targa: String
+odometroKm: Integer
+--
+sospendiDisponibilita()
+ripristina()
+fg=#286655
+bg=#DBEEE7
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>268</x>
+      <y>488</y>
+      <w>88</w>
+      <h>56</h>
+    </coordinates>
+    <panel_attributes>«entity»
+*Checklist*
+--
+id: int
+soccorritoreId: int
+eseguitaIl: DateTime
+superata: Boolean
+anomalie: String [0..*]
+fg=#286655
+bg=#FFFFFF
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>364</x>
+      <y>480</y>
+      <w>88</w>
+      <h>64</h>
+    </coordinates>
+    <panel_attributes>«aggregate root»
+*SegnalazioneGuasto*
+--
+id: int
+soccorritoreId: int
+descrizione: String
+rilevatoIl: DateTime
+bloccante: Boolean
+stato: String
+--
+prendiInCarico()
+risolvi()
+fg=#286655
+bg=#DBEEE7
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>144</x>
+      <y>580</y>
+      <w>88</w>
+      <h>44</h>
+    </coordinates>
+    <panel_attributes>«entity»
+*Attrezzatura*
+--
+id: int
+descrizione: String
+funzionante: Boolean
+scadenza: Date [0..1]
+fg=#286655
+bg=#FFFFFF
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>268</x>
+      <y>560</y>
+      <w>88</w>
+      <h>44</h>
+    </coordinates>
+    <panel_attributes>«entity»
+*Sanificazione*
+--
+id: int
+soccorritoreId: int
+eseguitaIl: DateTime
+note: String [0..1]
+fg=#286655
+bg=#FFFFFF
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>248</x>
+      <y>616</y>
+      <w>88</w>
+      <h>48</h>
+    </coordinates>
+    <panel_attributes>«entity»
+*Rifornimento*
+--
+id: int
+soccorritoreId: UUID
+effettuatoIl: DateTime
+odometroKm: Integer
+importo: Decimal
+fg=#286655
+bg=#FFFFFF
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>364</x>
+      <y>580</y>
+      <w>88</w>
+      <h>72</h>
+    </coordinates>
+    <panel_attributes>«aggregate root»
+*Manutenzione*
+--
+id: int
+mezzoId: int
+tipo: String
+previstaIl: Date
+eseguitaIl: Date [0..1]
+costo: Decimal [0..1]
+documentoRef: String [0..1]
+--
+pianifica()
+registraEsecuzione()
+fg=#286655
+bg=#DBEEE7
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>228</x>
+      <y>496</y>
+      <w>52</w>
+      <h>16</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
+fg=#526579
+fontsize=12
+layer=1
+m2=0..*</panel_attributes>
+    <additional_attributes>10.0;10.0;105.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>212</x>
+      <y>468</y>
+      <w>212</w>
+      <h>20</h>
+    </coordinates>
+    <panel_attributes>lt=-
+fg=#526579
+fontsize=12
+layer=1
+m1=1
+m2=0..*</panel_attributes>
+    <additional_attributes>10.0;30.0;10.0;10.0;495.0;10.0;495.0;30.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>180</x>
+      <y>544</y>
+      <w>20</w>
+      <h>44</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
+fg=#526579
+fontsize=12
+layer=1
+m1=1
+m2=0..*</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;90.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>228</x>
+      <y>516</y>
+      <w>52</w>
+      <h>68</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
+fg=#526579
+fontsize=12
+layer=1
+m1=1
+m2=0..*</panel_attributes>
+    <additional_attributes>10.0;10.0;40.0;10.0;40.0;145.0;105.0;145.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>228</x>
+      <y>536</y>
+      <w>32</w>
+      <h>112</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
+fg=#526579
+fontsize=12
+layer=1
+m1=1
+m2=0..*</panel_attributes>
+    <additional_attributes>10.0;10.0;25.0;10.0;25.0;250.0;55.0;250.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>404</x>
+      <y>540</y>
+      <w>20</w>
+      <h>52</h>
+    </coordinates>
+    <panel_attributes>lt=-
+fg=#526579
+fontsize=12
+layer=1
+m1=0..1
+m2=0..*</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;105.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>480</x>
+      <y>480</y>
+      <w>92</w>
+      <h>68</h>
+    </coordinates>
+    <panel_attributes>«aggregate root»
+*Soccorritore*
+--
+id: int
+nome: String
+cognome: String
+ruoli: String [1..*]
+--
+dichiaraDisponibilita()
+verificaAbilitazioni()
+fg=#805619
+bg=#F5E7CE
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>676</x>
+      <y>480</y>
+      <w>96</w>
+      <h>68</h>
+    </coordinates>
+    <panel_attributes>«aggregate root»
+*Turno*
+--
+id: int
+inizio: DateTime
+fine: DateTime
+ruoliRichiesti: String [1..*]
+pubblicato: Boolean
+--
+assegna(soccorritoreId: UUID)
+verificaCopertura()
+pubblica()
+fg=#805619
+bg=#F5E7CE
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>480</x>
+      <y>568</y>
+      <w>88</w>
+      <h>40</h>
+    </coordinates>
+    <panel_attributes>«entity»
+*Certificazione*
+--
+id: int
+abilitazione: String
+scadenza: Date
+--
+validaAlla(data: Date): Boolean
+fg=#805619
+bg=#FFFFFF
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>584</x>
+      <y>580</y>
+      <w>80</w>
+      <h>40</h>
+    </coordinates>
+    <panel_attributes>«entity»
+*Contratto*
+--
+id: int
+inizio: Date
+fine: Date [0..1]
+retribuzioneBase: Decimal
+fg=#805619
+bg=#FFFFFF
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>684</x>
+      <y>580</y>
+      <w>88</w>
+      <h>44</h>
+    </coordinates>
+    <panel_attributes>«entity»
+*Presenza*
+--
+soccorritoreId: int
+presente: Boolean
+oreLavorate: Decimal
+fg=#805619
+bg=#FFFFFF
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>480</x>
+      <y>636</y>
+      <w>88</w>
+      <h>48</h>
+    </coordinates>
+    <panel_attributes>«aggregate root»
+*CorsoFormazione*
+--
+id: int
+abilitazione: String
+data: Date
+partecipantiId: List&lt;Soccorritore&gt;
+--
+programma()
+fg=#805619
+bg=#F5E7CE
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>584</x>
+      <y>636</y>
+      <w>80</w>
+      <h>36</h>
+    </coordinates>
+    <panel_attributes>«value object»
+*Disponibilita*
+--
+inizio: DateTime
+fine: DateTime
+disponibile: Boolean
+fg=#805619
+bg=#FFFFFF
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>568</x>
+      <y>488</y>
+      <w>116</w>
+      <h>20</h>
+    </coordinates>
+    <panel_attributes>lt=-
+fg=#526579
+fontsize=12
+layer=1
+m1=0..*
+m2=0..*
+equipaggio</panel_attributes>
+    <additional_attributes>10.0;20.0;270.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>516</x>
+      <y>544</y>
+      <w>20</w>
+      <h>36</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
+fg=#526579
+fontsize=12
+layer=1
+m1=1
+m2=0..*</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;65.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>568</x>
+      <y>512</y>
+      <w>72</w>
+      <h>76</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
+fg=#526579
+fontsize=12
+layer=1
+m1=1
+m2=0..*</panel_attributes>
+    <additional_attributes>10.0;10.0;140.0;10.0;140.0;165.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>568</x>
+      <y>532</y>
+      <w>24</w>
+      <h>128</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
+fg=#526579
+fontsize=12
+layer=1
+m1=1
+m2=0..*</panel_attributes>
+    <additional_attributes>10.0;10.0;25.0;10.0;25.0;290.0;40.0;290.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>724</x>
+      <y>544</y>
+      <w>20</w>
+      <h>44</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
+fg=#526579
+fontsize=12
+layer=1
+m1=1
+m2=0..*</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;90.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>516</x>
+      <y>608</y>
+      <w>20</w>
+      <h>40</h>
+    </coordinates>
+    <panel_attributes>lt=-
+fg=#526579
+fontsize=12
+layer=1
+m1=0..*
+m2=0..1</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;75.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>552</x>
+      <y>292</y>
+      <w>136</w>
+      <h>16</h>
+    </coordinates>
+    <panel_attributes>lt=..&gt;
+fg=#365D80
+fontsize=12
+layer=1
+trasporto completato
+lw=2</panel_attributes>
+    <additional_attributes>10.0;20.0;320.0;20.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>188</x>
+      <y>372</y>
+      <w>196</w>
+      <h>116</h>
+    </coordinates>
+    <panel_attributes>lt=..&gt;
+fg=#365D80
+fontsize=12
+layer=1
+mezzoId
+lw=2</panel_attributes>
+    <additional_attributes>465.0;10.0;465.0;50.0;10.0;50.0;10.0;265.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>204</x>
+      <y>344</y>
+      <w>300</w>
+      <h>144</h>
+    </coordinates>
+    <panel_attributes>lt=..&gt;
+fg=#365D80
+fontsize=12
+layer=1
+indisponibilità o ripristino
+lw=2</panel_attributes>
+    <additional_attributes>10.0;340.0;10.0;180.0;725.0;180.0;725.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>396</x>
+      <y>372</y>
+      <w>136</w>
+      <h>116</h>
+    </coordinates>
+    <panel_attributes>lt=..&gt;
+fg=#365D80
+fontsize=12
+layer=1
+soccorritoriId
+lw=2</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;140.0;315.0;140.0;315.0;265.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>424</x>
+      <y>372</y>
+      <w>292</w>
+      <h>116</h>
+    </coordinates>
+    <panel_attributes>lt=..&gt;
+fg=#365D80
+fontsize=12
+layer=1
+turnoId
+lw=2</panel_attributes>
+    <additional_attributes>10.0;10.0;10.0;170.0;710.0;170.0;710.0;265.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>532</x>
+      <y>344</y>
+      <w>208</w>
+      <h>144</h>
+    </coordinates>
+    <panel_attributes>lt=..&gt;
+fg=#365D80
+fontsize=12
+layer=1
+turno pubblicato o aggiornato
+lw=2</panel_attributes>
+    <additional_attributes>500.0;340.0;500.0;165.0;10.0;165.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>448</x>
+      <y>512</y>
+      <w>40</w>
+      <h>12</h>
+    </coordinates>
+    <panel_attributes>lt=..&gt;
+fg=#365D80
+fontsize=12
+layer=1
+lw=2</panel_attributes>
+    <additional_attributes>10.0;10.0;80.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>660</x>
+      <y>392</y>
+      <w>52</w>
+      <h>224</h>
+    </coordinates>
+    <panel_attributes>lt=..&gt;
+fg=#365D80
+fontsize=12
+layer=1
+lw=2</panel_attributes>
+    <additional_attributes>10.0;535.0;25.0;535.0;25.0;75.0;110.0;75.0;110.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Text</id>
+    <coordinates>
+      <x>668</x>
+      <y>412</y>
+      <w>36</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>retribuzione
+fg=#365D80
+fontsize=12
+halign=center
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>740</x>
+      <y>392</y>
+      <w>48</w>
+      <h>216</h>
+    </coordinates>
+    <panel_attributes>lt=..&gt;
+fg=#365D80
+fontsize=12
+layer=1
+lw=2</panel_attributes>
+    <additional_attributes>80.0;520.0;100.0;520.0;100.0;90.0;10.0;90.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>Text</id>
+    <coordinates>
+      <x>744</x>
+      <y>416</y>
+      <w>36</w>
+      <h>8</h>
+    </coordinates>
+    <panel_attributes>ore lavorate
+fg=#365D80
+fontsize=12
+halign=center
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>408</x>
+      <y>476</y>
+      <w>436</w>
+      <h>232</h>
+    </coordinates>
+    <panel_attributes>lt=..&gt;
+fg=#365D80
+fontsize=12
+layer=1
+spesa di riparazione
+lw=2</panel_attributes>
+    <additional_attributes>10.0;445.0;10.0;560.0;1070.0;560.0;1070.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>680</x>
+      <y>344</y>
+      <w>92</w>
+      <h>52</h>
+    </coordinates>
+    <panel_attributes>«aggregate root»
+*LiquidazioneStipendio*
+--
+id: int
+soccorritoreId: int
+mese: Date
+importo: Decimal
+--
+calcolaImporto()
+paga()
+fg=#8A4059
+bg=#F5DFE7
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>500</x>
+      <y>208</y>
+      <w>356</w>
+      <h>36</h>
+    </coordinates>
+    <panel_attributes>lt=-
+fg=#526579
+fontsize=12
+layer=1
+m1=0..1
+m2=0..1</panel_attributes>
+    <additional_attributes>850.0;40.0;850.0;10.0;10.0;10.0;10.0;70.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>296</x>
+      <y>476</y>
+      <w>600</w>
+      <h>248</h>
+    </coordinates>
+    <panel_attributes>lt=..&gt;
+fg=#365D80
+fontsize=12
+layer=1
+spesa di rifornimento
+lw=2</panel_attributes>
+    <additional_attributes>10.0;465.0;10.0;600.0;1480.0;600.0;1480.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>420</x>
+      <y>152</y>
+      <w>60</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>&lt;&lt;Enumeration&gt;&gt;
+&lt;&lt;Value Object&gt;&gt;
+StatoScheda
+--
+CREATA
+ASSEGNATA
+IN_CORSO
+COMPLETA
+ANNULLATA
+fg=#235487
+bg=#DCEAF9
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>464</x>
+      <y>208</y>
+      <w>20</w>
+      <h>36</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+fg=#526579
+fontsize=12
+layer=1
+m2=1
+r2=stato</panel_attributes>
+    <additional_attributes>10.0;70.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>696</x>
+      <y>144</y>
+      <w>60</w>
+      <h>56</h>
+    </coordinates>
+    <panel_attributes>&lt;&lt;Enumeration&gt;&gt;
+&lt;&lt;Value Object&gt;&gt;
+StatoScheda
+--
+CREATA
+COMPLETA
+ANNULLATA
+fg=#8A4059
+bg=#F5DFE7
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>740</x>
+      <y>196</y>
+      <w>20</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+fg=#526579
+fontsize=12
+layer=1
+m2=1
+r2=stato</panel_attributes>
+    <additional_attributes>10.0;130.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>56</x>
+      <y>440</y>
+      <w>60</w>
+      <h>48</h>
+    </coordinates>
+    <panel_attributes>&lt;&lt;Enumeration&gt;&gt;
+&lt;&lt;Value Object&gt;&gt;
+StatoMezzo
+--
+OPERATIVO
+NON OPERATIVO
+fg=#286655
+bg=#DBEEE7
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>100</x>
+      <y>484</y>
+      <w>52</w>
+      <h>40</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+fg=#526579
+fontsize=12
+layer=1
+m2=1
+r2=stato</panel_attributes>
+    <additional_attributes>110.0;80.0;10.0;80.0;10.0;10.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>52</x>
+      <y>528</y>
+      <w>60</w>
+      <h>48</h>
+    </coordinates>
+    <panel_attributes>&lt;&lt;Enumeration&gt;&gt;
+&lt;&lt;Value Object&gt;&gt;
+TipoMezzo
+--
+BASE
+AVANZATO
+fg=#286655
+bg=#DBEEE7
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>108</x>
+      <y>544</y>
+      <w>60</w>
+      <h>28</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+fg=#526579
+fontsize=12
+layer=1
+m2=1
+r2=tipo</panel_attributes>
+    <additional_attributes>130.0;10.0;130.0;40.0;10.0;40.0</additional_attributes>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>400</x>
+      <y>728</y>
+      <w>60</w>
+      <h>40</h>
+    </coordinates>
+    <panel_attributes>&lt;&lt;Enumeration&gt;&gt;
+&lt;&lt;Value Object&gt;&gt;
+TipoDipendente
+--
+DIPENDENTE
+VOLONTARIO
+fg=#805619
+bg=#F5E7CE
+fontsize=12
+layer=2</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>456</x>
+      <y>536</y>
+      <w>32</w>
+      <h>236</h>
+    </coordinates>
+    <panel_attributes>lt=-&gt;
+fg=#526579
+fontsize=12
+layer=1
+m2=1
+r2=tipo</panel_attributes>
+    <additional_attributes>60.0;10.0;30.0;10.0;40.0;560.0;10.0;560.0</additional_attributes>
+  </element>
+</diagram>
