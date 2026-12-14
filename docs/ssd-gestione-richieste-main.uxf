@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <diagram program="umlet" version="15.1">
-  <zoom_level>8</zoom_level>
+  <zoom_level>6</zoom_level>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>72</x>
-      <y>16</y>
-      <w>376</w>
-      <h>48</h>
+      <x>78</x>
+      <y>66</y>
+      <w>282</w>
+      <h>36</h>
     </coordinates>
     <panel_attributes>valign=center
 halign=center
@@ -21,10 +21,10 @@ bg=#F9FF47</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>72</x>
-      <y>64</y>
-      <w>376</w>
-      <h>24</h>
+      <x>78</x>
+      <y>102</y>
+      <w>282</w>
+      <h>18</h>
     </coordinates>
     <panel_attributes>valign=center
 halign=center
@@ -36,10 +36,10 @@ fontsize=18</panel_attributes>
   <element>
     <id>UMLActor</id>
     <coordinates>
-      <x>0</x>
-      <y>16</y>
-      <w>64</w>
-      <h>88</h>
+      <x>24</x>
+      <y>66</y>
+      <w>48</w>
+      <h>66</h>
     </coordinates>
     <panel_attributes>Centralino</panel_attributes>
     <additional_attributes/>
@@ -47,10 +47,10 @@ fontsize=18</panel_attributes>
   <element>
     <id>UMLDeployment</id>
     <coordinates>
-      <x>472</x>
-      <y>32</y>
-      <w>88</w>
-      <h>40</h>
+      <x>378</x>
+      <y>78</y>
+      <w>66</w>
+      <h>30</h>
     </coordinates>
     <panel_attributes>API Gateway</panel_attributes>
     <additional_attributes/>
@@ -58,10 +58,10 @@ fontsize=18</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>504</x>
-      <y>64</y>
-      <w>24</w>
-      <h>696</h>
+      <x>402</x>
+      <y>102</y>
+      <w>18</w>
+      <h>522</h>
     </coordinates>
     <panel_attributes>lt=.</panel_attributes>
     <additional_attributes>10.0;10.0;10.0;850.0</additional_attributes>
@@ -69,10 +69,10 @@ fontsize=18</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>24</x>
-      <y>88</y>
-      <w>24</w>
-      <h>672</h>
+      <x>42</x>
+      <y>120</y>
+      <w>18</w>
+      <h>504</h>
     </coordinates>
     <panel_attributes>lt=.</panel_attributes>
     <additional_attributes>10.0;10.0;10.0;820.0</additional_attributes>
@@ -80,10 +80,10 @@ fontsize=18</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>24</x>
-      <y>104</y>
-      <w>504</w>
-      <h>32</h>
+      <x>42</x>
+      <y>132</y>
+      <w>378</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=-&gt;&gt;&gt;
 1. consultaRichiesteDiTrasporto(daVerificare)</panel_attributes>
@@ -92,10 +92,10 @@ fontsize=18</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>24</x>
-      <y>168</y>
-      <w>504</w>
-      <h>32</h>
+      <x>42</x>
+      <y>180</y>
+      <w>378</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=&lt;.
  elenco richieste di trasporto</panel_attributes>
@@ -104,10 +104,10 @@ fontsize=18</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>24</x>
-      <y>480</y>
-      <w>504</w>
-      <h>32</h>
+      <x>42</x>
+      <y>384</y>
+      <w>378</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=-&gt;&gt;&gt;
 4. registraPaziente(datiPaziente)</panel_attributes>
@@ -116,10 +116,10 @@ fontsize=18</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>24</x>
-      <y>536</y>
-      <w>504</w>
-      <h>32</h>
+      <x>42</x>
+      <y>432</y>
+      <w>378</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=&lt;.
 paziente aggiunto</panel_attributes>
@@ -128,22 +128,22 @@ paziente aggiunto</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>24</x>
-      <y>560</y>
-      <w>504</w>
-      <h>32</h>
+      <x>42</x>
+      <y>450</y>
+      <w>378</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=-&gt;&gt;&gt;
-5. aggiungeNoteAllaScheda(partenza, destinazione, data, orario, altro)</panel_attributes>
+5. aggiungeNoteAllaSchedaTrasporto(partenza, destinazione, data, orario, altro)</panel_attributes>
     <additional_attributes>10.0;20.0;610.0;20.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>24</x>
-      <y>616</y>
-      <w>504</w>
-      <h>32</h>
+      <x>42</x>
+      <y>492</y>
+      <w>378</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=&lt;.
 scheda trasporto aggiornata</panel_attributes>
@@ -152,10 +152,10 @@ scheda trasporto aggiornata</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>24</x>
-      <y>272</y>
-      <w>504</w>
-      <h>32</h>
+      <x>42</x>
+      <y>258</y>
+      <w>378</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=-&gt;&gt;&gt;
 3. selezionaRichiestaDiTrasportoApprovata(idRichiesta)</panel_attributes>
@@ -164,10 +164,10 @@ scheda trasporto aggiornata</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>24</x>
-      <y>456</y>
-      <w>504</w>
-      <h>32</h>
+      <x>42</x>
+      <y>366</y>
+      <w>378</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=&lt;.
 nuova scheda trasporto</panel_attributes>
@@ -176,10 +176,10 @@ nuova scheda trasporto</panel_attributes>
   <element>
     <id>UMLDeployment</id>
     <coordinates>
-      <x>632</x>
-      <y>32</y>
-      <w>104</w>
-      <h>40</h>
+      <x>498</x>
+      <y>78</y>
+      <w>78</w>
+      <h>30</h>
     </coordinates>
     <panel_attributes>Service Richieste</panel_attributes>
     <additional_attributes/>
@@ -187,10 +187,10 @@ nuova scheda trasporto</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>672</x>
-      <y>64</y>
-      <w>24</w>
-      <h>696</h>
+      <x>528</x>
+      <y>102</y>
+      <w>18</w>
+      <h>522</h>
     </coordinates>
     <panel_attributes>lt=.</panel_attributes>
     <additional_attributes>10.0;10.0;10.0;850.0</additional_attributes>
@@ -198,10 +198,10 @@ nuova scheda trasporto</panel_attributes>
   <element>
     <id>UMLDeployment</id>
     <coordinates>
-      <x>760</x>
-      <y>32</y>
-      <w>96</w>
-      <h>40</h>
+      <x>864</x>
+      <y>78</y>
+      <w>72</w>
+      <h>30</h>
     </coordinates>
     <panel_attributes>Service Mezzo</panel_attributes>
     <additional_attributes/>
@@ -209,10 +209,10 @@ nuova scheda trasporto</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>792</x>
-      <y>64</y>
-      <w>24</w>
-      <h>696</h>
+      <x>888</x>
+      <y>102</y>
+      <w>18</w>
+      <h>522</h>
     </coordinates>
     <panel_attributes>lt=.</panel_attributes>
     <additional_attributes>10.0;10.0;10.0;850.0</additional_attributes>
@@ -220,10 +220,10 @@ nuova scheda trasporto</panel_attributes>
   <element>
     <id>UMLDeployment</id>
     <coordinates>
-      <x>872</x>
-      <y>32</y>
-      <w>112</w>
-      <h>40</h>
+      <x>948</x>
+      <y>78</y>
+      <w>84</w>
+      <h>30</h>
     </coordinates>
     <panel_attributes>Service Personale</panel_attributes>
     <additional_attributes/>
@@ -231,10 +231,10 @@ nuova scheda trasporto</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>920</x>
-      <y>64</y>
-      <w>24</w>
-      <h>696</h>
+      <x>984</x>
+      <y>102</y>
+      <w>18</w>
+      <h>522</h>
     </coordinates>
     <panel_attributes>lt=.</panel_attributes>
     <additional_attributes>10.0;10.0;10.0;850.0</additional_attributes>
@@ -242,10 +242,10 @@ nuova scheda trasporto</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>672</x>
-      <y>136</y>
-      <w>16</w>
-      <h>128</h>
+      <x>528</x>
+      <y>156</y>
+      <w>12</w>
+      <h>96</h>
     </coordinates>
     <panel_attributes/>
     <additional_attributes/>
@@ -253,10 +253,10 @@ nuova scheda trasporto</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>504</x>
-      <y>120</y>
-      <w>184</w>
-      <h>32</h>
+      <x>402</x>
+      <y>144</y>
+      <w>138</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=-&gt;&gt;&gt;
 getRichieste(daVerificare)</panel_attributes>
@@ -265,10 +265,10 @@ getRichieste(daVerificare)</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>504</x>
-      <y>160</y>
-      <w>184</w>
-      <h>32</h>
+      <x>402</x>
+      <y>174</y>
+      <w>138</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=&lt;.
 elenco richieste di trasporto</panel_attributes>
@@ -277,10 +277,10 @@ elenco richieste di trasporto</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>24</x>
-      <y>192</y>
-      <w>504</w>
-      <h>32</h>
+      <x>42</x>
+      <y>198</y>
+      <w>378</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=-&gt;&gt;&gt;
 2. approvaRichiestaDiTrasporto(idRichiesta)</panel_attributes>
@@ -289,10 +289,10 @@ elenco richieste di trasporto</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>24</x>
-      <y>248</y>
-      <w>504</w>
-      <h>32</h>
+      <x>42</x>
+      <y>240</y>
+      <w>378</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=&lt;.
 richiesta approvata</panel_attributes>
@@ -301,10 +301,10 @@ richiesta approvata</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>504</x>
-      <y>200</y>
-      <w>184</w>
-      <h>32</h>
+      <x>402</x>
+      <y>204</y>
+      <w>138</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=-&gt;&gt;&gt;
 approvaRichiesta(idRichiesta)</panel_attributes>
@@ -313,10 +313,10 @@ approvaRichiesta(idRichiesta)</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>504</x>
-      <y>240</y>
-      <w>184</w>
-      <h>32</h>
+      <x>402</x>
+      <y>234</y>
+      <w>138</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=&lt;.
 richiesta approvata</panel_attributes>
@@ -325,10 +325,10 @@ richiesta approvata</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>680</x>
+      <x>534</x>
       <y>216</y>
-      <w>104</w>
-      <h>48</h>
+      <w>78</w>
+      <h>36</h>
     </coordinates>
     <panel_attributes>lt=-&gt;
 internal elab</panel_attributes>
@@ -337,10 +337,10 @@ internal elab</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>680</x>
-      <y>136</y>
-      <w>104</w>
-      <h>48</h>
+      <x>534</x>
+      <y>156</y>
+      <w>78</w>
+      <h>36</h>
     </coordinates>
     <panel_attributes>lt=-&gt;
 internal elab</panel_attributes>
@@ -349,10 +349,10 @@ internal elab</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>800</x>
-      <y>296</y>
-      <w>104</w>
-      <h>48</h>
+      <x>894</x>
+      <y>288</y>
+      <w>78</w>
+      <h>36</h>
     </coordinates>
     <panel_attributes>lt=-&gt;
 internal elab</panel_attributes>
@@ -361,58 +361,58 @@ internal elab</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>504</x>
-      <y>280</y>
-      <w>304</w>
-      <h>32</h>
+      <x>678</x>
+      <y>276</y>
+      <w>222</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=-&gt;&gt;&gt;
 getMezziDisponibili(mezzoDisponibile, allestimento)</panel_attributes>
-    <additional_attributes>10.0;20.0;360.0;20.0</additional_attributes>
+    <additional_attributes>10.0;20.0;350.0;20.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>504</x>
-      <y>320</y>
-      <w>304</w>
-      <h>32</h>
+      <x>678</x>
+      <y>306</y>
+      <w>222</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=&lt;.
 elenco mezzi di trasporto</panel_attributes>
-    <additional_attributes>10.0;20.0;360.0;20.0</additional_attributes>
+    <additional_attributes>10.0;20.0;350.0;20.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>504</x>
-      <y>344</y>
-      <w>432</w>
-      <h>32</h>
+      <x>678</x>
+      <y>324</y>
+      <w>318</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=-&gt;&gt;&gt;
-getEquipaggioDisponibile()</panel_attributes>
-    <additional_attributes>10.0;20.0;520.0;20.0</additional_attributes>
+getEquipaggiDisponibili()</panel_attributes>
+    <additional_attributes>10.0;20.0;510.0;20.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>504</x>
-      <y>384</y>
-      <w>432</w>
-      <h>32</h>
+      <x>678</x>
+      <y>354</y>
+      <w>318</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=&lt;.
 elenco equipaggi disponibili</panel_attributes>
-    <additional_attributes>10.0;20.0;520.0;20.0</additional_attributes>
+    <additional_attributes>10.0;20.0;510.0;20.0</additional_attributes>
   </element>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>792</x>
-      <y>296</y>
-      <w>16</w>
-      <h>40</h>
+      <x>888</x>
+      <y>288</y>
+      <w>12</w>
+      <h>30</h>
     </coordinates>
     <panel_attributes/>
     <additional_attributes/>
@@ -420,10 +420,10 @@ elenco equipaggi disponibili</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>920</x>
-      <y>360</y>
-      <w>16</w>
-      <h>40</h>
+      <x>984</x>
+      <y>336</y>
+      <w>12</w>
+      <h>30</h>
     </coordinates>
     <panel_attributes/>
     <additional_attributes/>
@@ -431,10 +431,10 @@ elenco equipaggi disponibili</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>928</x>
-      <y>360</y>
-      <w>104</w>
-      <h>48</h>
+      <x>990</x>
+      <y>336</y>
+      <w>78</w>
+      <h>36</h>
     </coordinates>
     <panel_attributes>lt=-&gt;
 internal elab</panel_attributes>
@@ -443,10 +443,10 @@ internal elab</panel_attributes>
   <element>
     <id>UMLDeployment</id>
     <coordinates>
-      <x>1000</x>
-      <y>32</y>
-      <w>112</w>
-      <h>40</h>
+      <x>750</x>
+      <y>78</y>
+      <w>84</w>
+      <h>30</h>
     </coordinates>
     <panel_attributes>Service Paziente</panel_attributes>
     <additional_attributes/>
@@ -454,10 +454,10 @@ internal elab</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1048</x>
-      <y>64</y>
-      <w>24</w>
-      <h>696</h>
+      <x>786</x>
+      <y>102</y>
+      <w>18</w>
+      <h>522</h>
     </coordinates>
     <panel_attributes>lt=.</panel_attributes>
     <additional_attributes>10.0;10.0;10.0;850.0</additional_attributes>
@@ -465,10 +465,10 @@ internal elab</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1048</x>
-      <y>504</y>
-      <w>16</w>
-      <h>40</h>
+      <x>786</x>
+      <y>402</y>
+      <w>12</w>
+      <h>30</h>
     </coordinates>
     <panel_attributes/>
     <additional_attributes/>
@@ -476,10 +476,10 @@ internal elab</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1056</x>
-      <y>504</y>
-      <w>104</w>
-      <h>48</h>
+      <x>792</x>
+      <y>402</y>
+      <w>78</w>
+      <h>36</h>
     </coordinates>
     <panel_attributes>lt=-&gt;
 internal elab</panel_attributes>
@@ -488,34 +488,34 @@ internal elab</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>504</x>
-      <y>488</y>
-      <w>560</w>
-      <h>32</h>
+      <x>402</x>
+      <y>390</y>
+      <w>396</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=-&gt;&gt;&gt;
 savePaziente(datiPaziente)</panel_attributes>
-    <additional_attributes>10.0;20.0;680.0;20.0</additional_attributes>
+    <additional_attributes>10.0;20.0;640.0;20.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>504</x>
-      <y>528</y>
-      <w>560</w>
-      <h>32</h>
+      <x>678</x>
+      <y>420</y>
+      <w>120</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=&lt;.
 paziente aggiunto</panel_attributes>
-    <additional_attributes>10.0;20.0;680.0;20.0</additional_attributes>
+    <additional_attributes>10.0;20.0;180.0;20.0</additional_attributes>
   </element>
   <element>
     <id>UMLDeployment</id>
     <coordinates>
-      <x>1128</x>
-      <y>32</y>
-      <w>112</w>
-      <h>40</h>
+      <x>636</x>
+      <y>78</y>
+      <w>84</w>
+      <h>30</h>
     </coordinates>
     <panel_attributes>Service Trasporto</panel_attributes>
     <additional_attributes/>
@@ -523,33 +523,21 @@ paziente aggiunto</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1176</x>
-      <y>64</y>
-      <w>24</w>
-      <h>696</h>
+      <x>672</x>
+      <y>102</y>
+      <w>18</w>
+      <h>522</h>
     </coordinates>
     <panel_attributes>lt=.</panel_attributes>
     <additional_attributes>10.0;10.0;10.0;850.0</additional_attributes>
   </element>
   <element>
-    <id>Relation</id>
-    <coordinates>
-      <x>1184</x>
-      <y>424</y>
-      <w>104</w>
-      <h>48</h>
-    </coordinates>
-    <panel_attributes>lt=-&gt;
-internal elab</panel_attributes>
-    <additional_attributes>10.0;10.0;40.0;10.0;40.0;40.0;10.0;40.0</additional_attributes>
-  </element>
-  <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>1176</x>
-      <y>424</y>
-      <w>16</w>
-      <h>280</h>
+      <x>672</x>
+      <y>276</y>
+      <w>12</w>
+      <h>306</h>
     </coordinates>
     <panel_attributes/>
     <additional_attributes/>
@@ -557,58 +545,58 @@ internal elab</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>504</x>
-      <y>408</y>
-      <w>688</w>
-      <h>32</h>
+      <x>402</x>
+      <y>264</y>
+      <w>282</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=-&gt;&gt;&gt;
 createNuovaSchedaTrasporto()</panel_attributes>
-    <additional_attributes>10.0;20.0;840.0;20.0</additional_attributes>
+    <additional_attributes>10.0;20.0;450.0;20.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>504</x>
-      <y>448</y>
-      <w>688</w>
-      <h>32</h>
+      <x>402</x>
+      <y>360</y>
+      <w>282</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=&lt;.
 nuova scheda trasporto</panel_attributes>
-    <additional_attributes>10.0;20.0;840.0;20.0</additional_attributes>
+    <additional_attributes>10.0;20.0;450.0;20.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>504</x>
-      <y>568</y>
-      <w>688</w>
-      <h>32</h>
+      <x>402</x>
+      <y>456</y>
+      <w>282</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=-&gt;&gt;&gt;
 updateSchedaTrasporto(partenza, destinazione, data, orario, altro)</panel_attributes>
-    <additional_attributes>10.0;20.0;840.0;20.0</additional_attributes>
+    <additional_attributes>10.0;20.0;450.0;20.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>504</x>
-      <y>608</y>
-      <w>688</w>
-      <h>32</h>
+      <x>402</x>
+      <y>486</y>
+      <w>282</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=&lt;.
-nuova scheda trasporto</panel_attributes>
-    <additional_attributes>10.0;20.0;840.0;20.0</additional_attributes>
+scheda trasporto aggiornata</panel_attributes>
+    <additional_attributes>10.0;20.0;450.0;20.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1184</x>
-      <y>584</y>
-      <w>104</w>
-      <h>48</h>
+      <x>678</x>
+      <y>462</y>
+      <w>78</w>
+      <h>36</h>
     </coordinates>
     <panel_attributes>lt=-&gt;
 internal elab</panel_attributes>
@@ -617,10 +605,10 @@ internal elab</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>24</x>
-      <y>640</y>
-      <w>504</w>
-      <h>32</h>
+      <x>42</x>
+      <y>510</y>
+      <w>378</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=-&gt;&gt;&gt;
 6. confermaSchedaTrasporto(schedaTrasporto)</panel_attributes>
@@ -629,34 +617,34 @@ internal elab</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>504</x>
-      <y>648</y>
-      <w>688</w>
-      <h>32</h>
+      <x>402</x>
+      <y>516</y>
+      <w>282</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=-&gt;&gt;&gt;
 notificaEquipaggio()</panel_attributes>
-    <additional_attributes>10.0;20.0;840.0;20.0</additional_attributes>
+    <additional_attributes>10.0;20.0;450.0;20.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>504</x>
-      <y>688</y>
-      <w>688</w>
-      <h>32</h>
+      <x>402</x>
+      <y>546</y>
+      <w>282</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=&lt;.
 equipaggio notificato</panel_attributes>
-    <additional_attributes>10.0;20.0;840.0;20.0</additional_attributes>
+    <additional_attributes>10.0;20.0;450.0;20.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>24</x>
-      <y>696</y>
-      <w>504</w>
-      <h>32</h>
+      <x>42</x>
+      <y>552</y>
+      <w>378</w>
+      <h>24</h>
     </coordinates>
     <panel_attributes>lt=&lt;.
 equipaggio notificato</panel_attributes>
@@ -665,10 +653,10 @@ equipaggio notificato</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1184</x>
-      <y>664</y>
-      <w>104</w>
-      <h>48</h>
+      <x>678</x>
+      <y>522</y>
+      <w>78</w>
+      <h>36</h>
     </coordinates>
     <panel_attributes>lt=-&gt;
 internal elab</panel_attributes>
@@ -677,10 +665,10 @@ internal elab</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>336</x>
-      <y>136</y>
-      <w>168</w>
-      <h>24</h>
+      <x>276</x>
+      <y>156</y>
+      <w>126</w>
+      <h>18</h>
     </coordinates>
     <panel_attributes>asynchronous communication
 bg=CYAN
@@ -690,14 +678,26 @@ fg=BLACK</panel_attributes>
   <element>
     <id>UMLGeneric</id>
     <coordinates>
-      <x>336</x>
-      <y>672</y>
-      <w>168</w>
-      <h>24</h>
+      <x>276</x>
+      <y>534</y>
+      <w>126</w>
+      <h>18</h>
     </coordinates>
     <panel_attributes>synchronous communication
 bg=CYAN
 fg=BLACK</panel_attributes>
     <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>402</x>
+      <y>426</y>
+      <w>282</w>
+      <h>24</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.
+paziente aggiunto</panel_attributes>
+    <additional_attributes>10.0;20.0;450.0;20.0</additional_attributes>
   </element>
 </diagram>
