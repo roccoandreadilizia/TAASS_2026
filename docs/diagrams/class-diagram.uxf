@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <diagram program="umlet" version="15.1">
-  <zoom_level>6</zoom_level>
+  <zoom_level>8</zoom_level>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>450</x>
-      <y>162</y>
-      <w>120</w>
-      <h>84</h>
+      <x>600</x>
+      <y>104</y>
+      <w>160</w>
+      <h>112</h>
     </coordinates>
     <panel_attributes>*Paziente*
 --
@@ -25,10 +25,10 @@ layer=2</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>624</x>
-      <y>228</y>
-      <w>144</w>
-      <h>132</h>
+      <x>832</x>
+      <y>192</y>
+      <w>192</w>
+      <h>176</h>
     </coordinates>
     <panel_attributes>*SchedaTrasporto*
 --
@@ -55,10 +55,10 @@ layer=2</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>630</x>
-      <y>402</y>
-      <w>126</w>
-      <h>66</h>
+      <x>840</x>
+      <y>424</y>
+      <w>168</w>
+      <h>88</h>
     </coordinates>
     <panel_attributes>*Assegnazione*
 --
@@ -77,10 +77,10 @@ layer=2</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>816</x>
+      <x>1088</x>
       <y>336</y>
-      <w>90</w>
-      <h>60</h>
+      <w>120</w>
+      <h>80</h>
     </coordinates>
     <panel_attributes>*FaseEsecuzione*
 --
@@ -96,10 +96,10 @@ layer=2</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>954</x>
-      <y>246</y>
-      <w>132</w>
-      <h>90</h>
+      <x>1272</x>
+      <y>216</y>
+      <w>176</w>
+      <h>120</h>
     </coordinates>
     <panel_attributes>*PraticaTrasporto*
 --
@@ -118,10 +118,10 @@ layer=2</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>954</x>
-      <y>114</y>
-      <w>126</w>
-      <h>90</h>
+      <x>1272</x>
+      <y>40</y>
+      <w>168</w>
+      <h>120</h>
     </coordinates>
     <panel_attributes>*Convenzione*
 --
@@ -140,10 +140,10 @@ layer=2</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>1158</x>
-      <y>138</y>
-      <w>120</w>
-      <h>66</h>
+      <x>1544</x>
+      <y>72</y>
+      <w>160</w>
+      <h>88</h>
     </coordinates>
     <panel_attributes>*StrutturaOspedaliera*
 --
@@ -158,10 +158,10 @@ layer=2</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>960</x>
-      <y>372</y>
-      <w>126</w>
-      <h>78</h>
+      <x>1280</x>
+      <y>384</y>
+      <w>168</w>
+      <h>104</h>
     </coordinates>
     <panel_attributes>*Fattura*
 --
@@ -180,10 +180,10 @@ layer=2</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>1110</x>
-      <y>372</y>
-      <w>120</w>
-      <h>96</h>
+      <x>1480</x>
+      <y>384</y>
+      <w>160</w>
+      <h>128</h>
     </coordinates>
     <panel_attributes>*Spesa*
 --
@@ -203,10 +203,10 @@ layer=2</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>150</x>
-      <y>516</y>
-      <w>132</w>
-      <h>78</h>
+      <x>200</x>
+      <y>576</y>
+      <w>176</w>
+      <h>104</h>
     </coordinates>
     <panel_attributes>*Mezzo*
 --
@@ -225,10 +225,10 @@ layer=2</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>330</x>
-      <y>528</y>
-      <w>132</w>
-      <h>84</h>
+      <x>440</x>
+      <y>592</y>
+      <w>176</w>
+      <h>112</h>
     </coordinates>
     <panel_attributes>*Checklist*
 --
@@ -246,10 +246,10 @@ layer=2</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>480</x>
-      <y>516</y>
-      <w>132</w>
-      <h>96</h>
+      <x>640</x>
+      <y>576</y>
+      <w>176</w>
+      <h>128</h>
     </coordinates>
     <panel_attributes>*SegnalazioneGuasto*
 --
@@ -271,10 +271,10 @@ layer=2</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>108</x>
-      <y>666</y>
-      <w>132</w>
-      <h>66</h>
+      <x>144</x>
+      <y>776</y>
+      <w>176</w>
+      <h>88</h>
     </coordinates>
     <panel_attributes>*Attrezzatura*
 --
@@ -292,10 +292,10 @@ layer=2</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>330</x>
-      <y>630</y>
-      <w>132</w>
-      <h>78</h>
+      <x>440</x>
+      <y>728</y>
+      <w>176</w>
+      <h>104</h>
     </coordinates>
     <panel_attributes>*Sanificazione*
 --
@@ -314,10 +314,10 @@ layer=2</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>330</x>
-      <y>720</y>
-      <w>132</w>
-      <h>90</h>
+      <x>440</x>
+      <y>848</y>
+      <w>176</w>
+      <h>120</h>
     </coordinates>
     <panel_attributes>*Rifornimento*
 --
@@ -337,10 +337,10 @@ layer=2</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>480</x>
-      <y>672</y>
-      <w>132</w>
-      <h>108</h>
+      <x>640</x>
+      <y>784</y>
+      <w>176</w>
+      <h>144</h>
     </coordinates>
     <panel_attributes>*Manutenzione*
 --
@@ -363,10 +363,10 @@ layer=2</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>276</x>
-      <y>540</y>
-      <w>72</w>
-      <h>24</h>
+      <x>368</x>
+      <y>608</y>
+      <w>96</w>
+      <h>32</h>
     </coordinates>
     <panel_attributes>lt=-
 fg=#526579
@@ -379,10 +379,10 @@ m2=0..*</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>162</x>
-      <y>588</y>
-      <w>30</w>
-      <h>90</h>
+      <x>216</x>
+      <y>672</y>
+      <w>40</w>
+      <h>120</h>
     </coordinates>
     <panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
 fg=#526579
@@ -395,10 +395,10 @@ m2=0..*</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>858</x>
-      <y>630</y>
-      <w>138</w>
-      <h>102</h>
+      <x>1144</x>
+      <y>728</y>
+      <w>184</w>
+      <h>136</h>
     </coordinates>
     <panel_attributes>*Personale*
 --
@@ -420,10 +420,10 @@ layer=2</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>828</x>
-      <y>780</y>
-      <w>132</w>
-      <h>66</h>
+      <x>1104</x>
+      <y>928</y>
+      <w>176</w>
+      <h>88</h>
     </coordinates>
     <panel_attributes>*Certificazione*
 --
@@ -440,10 +440,10 @@ layer=2</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>984</x>
-      <y>774</y>
-      <w>120</w>
-      <h>60</h>
+      <x>1312</x>
+      <y>920</y>
+      <w>160</w>
+      <h>80</h>
     </coordinates>
     <panel_attributes>*Contratto*
 --
@@ -459,10 +459,10 @@ layer=2</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>546</x>
-      <y>462</y>
-      <w>600</w>
-      <h>408</h>
+      <x>728</x>
+      <y>504</y>
+      <w>800</w>
+      <h>544</h>
     </coordinates>
     <panel_attributes>lt=..&gt;
 fg=#365D80
@@ -475,10 +475,10 @@ lw=2</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>402</x>
-      <y>462</y>
-      <w>822</w>
-      <h>420</h>
+      <x>536</x>
+      <y>504</y>
+      <w>1096</w>
+      <h>560</h>
     </coordinates>
     <panel_attributes>lt=..&gt;
 fg=#365D80
@@ -491,10 +491,10 @@ lw=2</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>816</x>
-      <y>228</y>
-      <w>90</w>
-      <h>90</h>
+      <x>1088</x>
+      <y>192</y>
+      <w>120</w>
+      <h>120</h>
     </coordinates>
     <panel_attributes>&lt;&lt;Enumeration&gt;&gt;
 &lt;&lt;Value Object&gt;&gt;
@@ -514,10 +514,10 @@ layer=2</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>762</x>
-      <y>240</y>
-      <w>66</w>
-      <h>30</h>
+      <x>1016</x>
+      <y>208</y>
+      <w>88</w>
+      <h>40</h>
     </coordinates>
     <panel_attributes>lt=-&gt;
 fg=#526579
@@ -530,10 +530,10 @@ r2=stato</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>1146</x>
-      <y>246</y>
-      <w>90</w>
-      <h>84</h>
+      <x>1528</x>
+      <y>216</y>
+      <w>120</w>
+      <h>112</h>
     </coordinates>
     <panel_attributes>&lt;&lt;Enumeration&gt;&gt;
 &lt;&lt;Value Object&gt;&gt;
@@ -550,10 +550,10 @@ layer=2</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1080</x>
-      <y>276</y>
-      <w>78</w>
-      <h>30</h>
+      <x>1440</x>
+      <y>256</y>
+      <w>104</w>
+      <h>40</h>
     </coordinates>
     <panel_attributes>lt=-&gt;
 fg=#526579
@@ -566,10 +566,10 @@ r2=stato</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>18</x>
-      <y>456</y>
-      <w>90</w>
-      <h>72</h>
+      <x>24</x>
+      <y>496</y>
+      <w>120</w>
+      <h>96</h>
     </coordinates>
     <panel_attributes>&lt;&lt;Enumeration&gt;&gt;
 &lt;&lt;Value Object&gt;&gt;
@@ -586,10 +586,10 @@ layer=2</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>84</x>
-      <y>522</y>
-      <w>78</w>
-      <h>60</h>
+      <x>112</x>
+      <y>584</y>
+      <w>104</w>
+      <h>80</h>
     </coordinates>
     <panel_attributes>lt=-&gt;
 fg=#526579
@@ -603,9 +603,9 @@ r2=stato</panel_attributes>
     <id>UMLClass</id>
     <coordinates>
       <x>0</x>
-      <y>588</y>
-      <w>90</w>
-      <h>72</h>
+      <y>672</y>
+      <w>120</w>
+      <h>96</h>
     </coordinates>
     <panel_attributes>&lt;&lt;Enumeration&gt;&gt;
 &lt;&lt;Value Object&gt;&gt;
@@ -622,10 +622,10 @@ layer=2</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>84</x>
-      <y>588</y>
-      <w>84</w>
-      <h>66</h>
+      <x>112</x>
+      <y>672</y>
+      <w>112</w>
+      <h>88</h>
     </coordinates>
     <panel_attributes>lt=-&gt;
 fg=#526579
@@ -638,10 +638,10 @@ r2=tipo</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>1014</x>
-      <y>672</y>
-      <w>90</w>
-      <h>60</h>
+      <x>1352</x>
+      <y>784</y>
+      <w>120</w>
+      <h>80</h>
     </coordinates>
     <panel_attributes>&lt;&lt;Enumeration&gt;&gt;
 &lt;&lt;Value Object&gt;&gt;
@@ -658,10 +658,10 @@ layer=2</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>990</x>
-      <y>642</y>
-      <w>90</w>
-      <h>42</h>
+      <x>1320</x>
+      <y>744</y>
+      <w>120</w>
+      <h>56</h>
     </coordinates>
     <panel_attributes>lt=-&gt;
 fg=#526579
@@ -674,10 +674,10 @@ r2=tipo</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>1452</x>
-      <y>720</y>
-      <w>90</w>
-      <h>72</h>
+      <x>1936</x>
+      <y>848</y>
+      <w>120</w>
+      <h>96</h>
     </coordinates>
     <panel_attributes>&lt;&lt;Enumeration&gt;&gt;
 &lt;&lt;Value Object&gt;&gt;
@@ -695,10 +695,10 @@ layer=2</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1404</x>
-      <y>690</y>
-      <w>138</w>
-      <h>42</h>
+      <x>1872</x>
+      <y>808</y>
+      <w>184</w>
+      <h>56</h>
     </coordinates>
     <panel_attributes>lt=-&gt;
 fg=#526579
@@ -711,10 +711,10 @@ r2=fasciaOraria</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>444</x>
-      <y>84</y>
-      <w>144</w>
-      <h>48</h>
+      <x>592</x>
+      <y>0</y>
+      <w>192</w>
+      <h>64</h>
     </coordinates>
     <panel_attributes>*Pazienti*
 --
@@ -727,10 +727,10 @@ layer=2</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>510</x>
-      <y>126</y>
-      <w>18</w>
-      <h>48</h>
+      <x>680</x>
+      <y>56</y>
+      <w>24</w>
+      <h>64</h>
     </coordinates>
     <panel_attributes>lt=&lt;.
 fg=#526579
@@ -741,10 +741,10 @@ layer=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>690</x>
-      <y>162</y>
-      <w>18</w>
-      <h>78</h>
+      <x>920</x>
+      <y>104</y>
+      <w>24</w>
+      <h>104</h>
     </coordinates>
     <panel_attributes>lt=&lt;.
 fg=#526579
@@ -755,10 +755,10 @@ layer=1</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>636</x>
-      <y>120</y>
-      <w>144</w>
-      <h>48</h>
+      <x>848</x>
+      <y>48</y>
+      <w>192</w>
+      <h>64</h>
     </coordinates>
     <panel_attributes>«repository»
 *SchedeTrasporto*
@@ -773,10 +773,10 @@ layer=2</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>852</x>
-      <y>534</y>
-      <w>144</w>
-      <h>48</h>
+      <x>1136</x>
+      <y>600</y>
+      <w>192</w>
+      <h>64</h>
     </coordinates>
     <panel_attributes>*Organico*
 --
@@ -790,10 +790,10 @@ layer=2</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>924</x>
-      <y>576</y>
-      <w>18</w>
-      <h>66</h>
+      <x>1232</x>
+      <y>656</y>
+      <w>24</w>
+      <h>88</h>
     </coordinates>
     <panel_attributes>lt=&lt;.
 fg=#526579
@@ -804,10 +804,10 @@ layer=1</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>144</x>
-      <y>90</y>
-      <w>96</w>
-      <h>48</h>
+      <x>192</x>
+      <y>8</y>
+      <w>128</w>
+      <h>64</h>
     </coordinates>
     <panel_attributes>*Richiedenti*
 --
@@ -820,10 +820,10 @@ layer=2</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>144</x>
-      <y>162</y>
-      <w>84</w>
-      <h>84</h>
+      <x>192</x>
+      <y>104</y>
+      <w>112</w>
+      <h>112</h>
     </coordinates>
     <panel_attributes>*Richiedente*
 --
@@ -840,10 +840,10 @@ layer=2</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>294</x>
-      <y>162</y>
-      <w>132</w>
-      <h>126</h>
+      <x>392</x>
+      <y>104</y>
+      <w>176</w>
+      <h>168</h>
     </coordinates>
     <panel_attributes>*RichiestaTrasporto*
 --
@@ -864,10 +864,10 @@ layer=2</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>306</x>
-      <y>324</y>
-      <w>96</w>
-      <h>60</h>
+      <x>408</x>
+      <y>320</y>
+      <w>128</w>
+      <h>80</h>
     </coordinates>
     <panel_attributes>«enumeration»
 *StatoRichiesta*
@@ -883,10 +883,10 @@ layer=2</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>180</x>
-      <y>132</y>
-      <w>18</w>
-      <h>42</h>
+      <x>240</x>
+      <y>64</y>
+      <w>24</w>
+      <h>56</h>
     </coordinates>
     <panel_attributes>lt=&lt;.
 fg=#526579
@@ -897,10 +897,10 @@ layer=1</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>1254</x>
-      <y>672</y>
-      <w>156</w>
-      <h>96</h>
+      <x>1672</x>
+      <y>784</y>
+      <w>208</w>
+      <h>128</h>
     </coordinates>
     <panel_attributes>*Turno*
 --
@@ -913,6 +913,7 @@ layer=1</panel_attributes>
 -sostituisci(personaleId)
 -pubblica()
 -varificaCopertura()
+-getDisponibilità(giorno)
 fg=#000000
 fontsize=12
 layer=2</panel_attributes>
@@ -921,10 +922,10 @@ layer=2</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>1296</x>
-      <y>516</y>
-      <w>156</w>
-      <h>48</h>
+      <x>1728</x>
+      <y>576</y>
+      <w>208</w>
+      <h>64</h>
     </coordinates>
     <panel_attributes>*ComposizioneEquipaggio*
 --
@@ -938,10 +939,10 @@ layer=2</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>1296</x>
-      <y>396</y>
-      <w>180</w>
-      <h>78</h>
+      <x>1728</x>
+      <y>416</y>
+      <w>240</w>
+      <h>104</h>
     </coordinates>
     <panel_attributes>*DisponibilitaPersonale*
 --
@@ -960,10 +961,10 @@ layer=2</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>1302</x>
-      <y>318</y>
-      <w>180</w>
-      <h>42</h>
+      <x>1736</x>
+      <y>312</y>
+      <w>240</w>
+      <h>56</h>
     </coordinates>
     <panel_attributes>*Disponibilita*
 --
@@ -976,10 +977,10 @@ layer=2</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1380</x>
-      <y>354</y>
-      <w>30</w>
-      <h>54</h>
+      <x>1840</x>
+      <y>360</y>
+      <w>40</w>
+      <h>72</h>
     </coordinates>
     <panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
 m1=1
@@ -991,10 +992,10 @@ layer=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>762</x>
-      <y>342</y>
-      <w>66</w>
-      <h>24</h>
+      <x>1016</x>
+      <y>344</y>
+      <w>88</w>
+      <h>32</h>
     </coordinates>
     <panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
 m1=1
@@ -1006,10 +1007,10 @@ layer=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>420</x>
-      <y>276</y>
-      <w>216</w>
-      <h>24</h>
+      <x>560</x>
+      <y>256</y>
+      <w>288</w>
+      <h>32</h>
     </coordinates>
     <panel_attributes>lt=-
 m1=0..1
@@ -1021,10 +1022,10 @@ layer=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>564</x>
-      <y>222</y>
-      <w>72</w>
-      <h>66</h>
+      <x>752</x>
+      <y>184</y>
+      <w>96</w>
+      <h>88</h>
     </coordinates>
     <panel_attributes>lt=-
 m1=0..n
@@ -1036,10 +1037,10 @@ layer=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>222</x>
-      <y>192</y>
-      <w>84</w>
-      <h>24</h>
+      <x>296</x>
+      <y>144</y>
+      <w>112</w>
+      <h>32</h>
     </coordinates>
     <panel_attributes>lt=-
 m1=0..n
@@ -1051,10 +1052,10 @@ layer=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>342</x>
-      <y>282</y>
-      <w>30</w>
-      <h>54</h>
+      <x>456</x>
+      <y>264</y>
+      <w>40</w>
+      <h>72</h>
     </coordinates>
     <panel_attributes>lt=-&gt;
 fg=#526579
@@ -1067,10 +1068,10 @@ r2=stato</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>684</x>
-      <y>354</y>
-      <w>30</w>
-      <h>60</h>
+      <x>912</x>
+      <y>360</y>
+      <w>40</w>
+      <h>80</h>
     </coordinates>
     <panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
 m1=1
@@ -1082,10 +1083,10 @@ layer=1</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>654</x>
-      <y>648</y>
-      <w>138</w>
-      <h>48</h>
+      <x>872</x>
+      <y>752</y>
+      <w>184</w>
+      <h>64</h>
     </coordinates>
     <panel_attributes>*MembroEquipaggio*
 --
@@ -1100,10 +1101,10 @@ layer=2</panel_attributes>
   <element>
     <id>UMLClass</id>
     <coordinates>
-      <x>654</x>
-      <y>510</y>
-      <w>138</w>
-      <h>78</h>
+      <x>872</x>
+      <y>568</y>
+      <w>184</w>
+      <h>104</h>
     </coordinates>
     <panel_attributes>*Equipaggio*
 --
@@ -1123,10 +1124,10 @@ layer=2</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>714</x>
-      <y>582</y>
-      <w>30</w>
-      <h>78</h>
+      <x>952</x>
+      <y>664</y>
+      <w>40</w>
+      <h>104</h>
     </coordinates>
     <panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
 m1=1
@@ -1138,10 +1139,10 @@ layer=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>786</x>
-      <y>672</y>
-      <w>84</w>
-      <h>24</h>
+      <x>1048</x>
+      <y>784</y>
+      <w>112</w>
+      <h>32</h>
     </coordinates>
     <panel_attributes>lt=-
 m1=1
@@ -1153,10 +1154,10 @@ layer=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>882</x>
-      <y>726</y>
-      <w>30</w>
-      <h>66</h>
+      <x>1176</x>
+      <y>856</y>
+      <w>40</w>
+      <h>88</h>
     </coordinates>
     <panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
 m1=1
@@ -1168,10 +1169,10 @@ layer=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>984</x>
-      <y>726</y>
-      <w>30</w>
-      <h>60</h>
+      <x>1312</x>
+      <y>856</y>
+      <w>40</w>
+      <h>80</h>
     </coordinates>
     <panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
 m1=1
@@ -1183,10 +1184,10 @@ layer=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>990</x>
-      <y>630</y>
-      <w>330</w>
-      <h>54</h>
+      <x>1320</x>
+      <y>728</y>
+      <w>440</w>
+      <h>72</h>
     </coordinates>
     <panel_attributes>lt=-
 m1=0..*
@@ -1198,10 +1199,10 @@ layer=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>786</x>
-      <y>510</y>
-      <w>522</w>
-      <h>24</h>
+      <x>1048</x>
+      <y>568</y>
+      <w>696</w>
+      <h>32</h>
     </coordinates>
     <panel_attributes>lt=&lt;..
 Crea</panel_attributes>
@@ -1210,10 +1211,10 @@ Crea</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>972</x>
-      <y>558</y>
-      <w>348</w>
-      <h>84</h>
+      <x>1296</x>
+      <y>632</y>
+      <w>464</w>
+      <h>112</h>
     </coordinates>
     <panel_attributes>lt=&lt;..
 Utilizza</panel_attributes>
@@ -1222,10 +1223,10 @@ Utilizza</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1374</x>
-      <y>468</y>
-      <w>48</w>
-      <h>60</h>
+      <x>1832</x>
+      <y>512</y>
+      <w>64</w>
+      <h>80</h>
     </coordinates>
     <panel_attributes>lt=&lt;..
 Consulta</panel_attributes>
@@ -1234,10 +1235,10 @@ Consulta</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>720</x>
-      <y>462</y>
-      <w>30</w>
-      <h>60</h>
+      <x>960</x>
+      <y>504</y>
+      <w>40</w>
+      <h>80</h>
     </coordinates>
     <panel_attributes>lt=&lt;&lt;&lt;&lt;&lt;-
 m1=1
@@ -1249,10 +1250,10 @@ layer=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>198</x>
-      <y>450</y>
-      <w>444</w>
-      <h>78</h>
+      <x>264</x>
+      <y>488</y>
+      <w>592</w>
+      <h>104</h>
     </coordinates>
     <panel_attributes>lt=-
 m1=0..1
@@ -1264,10 +1265,10 @@ layer=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>252</x>
-      <y>498</y>
-      <w>318</w>
-      <h>30</h>
+      <x>336</x>
+      <y>552</y>
+      <w>424</w>
+      <h>40</h>
     </coordinates>
     <panel_attributes>lt=-
 m1=0..*
@@ -1279,10 +1280,10 @@ layer=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>252</x>
-      <y>588</y>
-      <w>90</w>
-      <h>72</h>
+      <x>336</x>
+      <y>672</y>
+      <w>120</w>
+      <h>96</h>
     </coordinates>
     <panel_attributes>lt=-
 fg=#526579
@@ -1295,10 +1296,10 @@ m2=0..*</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>240</x>
-      <y>588</y>
-      <w>102</w>
-      <h>174</h>
+      <x>320</x>
+      <y>672</y>
+      <w>136</w>
+      <h>232</h>
     </coordinates>
     <panel_attributes>lt=-
 fg=#526579
@@ -1311,10 +1312,10 @@ m2=0..*</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>534</x>
-      <y>606</y>
-      <w>30</w>
-      <h>78</h>
+      <x>712</x>
+      <y>696</y>
+      <w>40</w>
+      <h>104</h>
     </coordinates>
     <panel_attributes>lt=-
 fg=#526579
@@ -1327,10 +1328,10 @@ m2=0..*</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>264</x>
-      <y>588</y>
-      <w>258</w>
-      <h>96</h>
+      <x>352</x>
+      <y>672</y>
+      <w>344</w>
+      <h>128</h>
     </coordinates>
     <panel_attributes>lt=-
 fg=#526579
@@ -1343,10 +1344,10 @@ m2=0..*</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1002</x>
-      <y>198</y>
-      <w>30</w>
-      <h>60</h>
+      <x>1336</x>
+      <y>152</y>
+      <w>40</w>
+      <h>80</h>
     </coordinates>
     <panel_attributes>lt=-
 fg=#526579
@@ -1359,10 +1360,10 @@ m2=0..*</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1074</x>
-      <y>180</y>
-      <w>96</w>
-      <h>24</h>
+      <x>1432</x>
+      <y>128</y>
+      <w>128</w>
+      <h>32</h>
     </coordinates>
     <panel_attributes>lt=-
 fg=#526579
@@ -1375,10 +1376,10 @@ m2=1</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1008</x>
-      <y>330</y>
-      <w>30</w>
-      <h>54</h>
+      <x>1344</x>
+      <y>328</y>
+      <w>40</w>
+      <h>72</h>
     </coordinates>
     <panel_attributes>lt=-
 fg=#526579
@@ -1391,10 +1392,10 @@ m2=0..*</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>762</x>
-      <y>318</y>
-      <w>204</w>
-      <h>24</h>
+      <x>1016</x>
+      <y>312</y>
+      <w>272</w>
+      <h>32</h>
     </coordinates>
     <panel_attributes>lt=-
 fg=#526579
